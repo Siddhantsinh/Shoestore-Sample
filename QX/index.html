@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOOZ - Footwear</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Top Announcement Bar (Marquee) -->
+    <div class="announcement-bar-marquee">
+        <div class="marquee-content">
+            <span>Get 15% off your first purchase when you sign up for our newsletter. <a href="#">Dismiss</a></span>
+            <span>Enjoy 20% off your entire order with the code SHOEFRESH20. <a href="#">Dismiss</a></span>
+            <span>Get 15% off your first purchase when you sign up for our newsletter. <a href="#">Dismiss</a></span>
+            <span>Enjoy 20% off your entire order with the code SHOEFRESH20. <a href="#">Dismiss</a></span>
+        </div>
+    </div>
+
+    <!-- Secondary Top Bar -->
+    <div class="secondary-top-bar">
+        <div class="top-bar-container">
+            <div class="top-bar-left">
+                One Day Delivery Available
+            </div>
+            <div class="top-bar-right">
+                <a href="#" id="loginLink">Login</a> / <a href="#" id="registerLink">Register</a>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <header class="main-header">
+        <div class="header-container">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="/">
+                    <img src="assets/logo.png" alt="SHOOZ Logo">
+                </a>
+            </div>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">Shop <i class="fas fa-chevron-down nav-chevron"></i></a></li>
+                    <li><a href="#">Product <i class="fas fa-chevron-down nav-chevron"></i></a></li>
+                    <li><a href="#">Blog <i class="fas fa-chevron-down nav-chevron"></i></a></li>
+                    <li><a href="#">Pages <i class="fas fa-chevron-down nav-chevron"></i></a></li>
+                    <li><a href="#">Buy Now <span class="badge-sale">Sale</span></a></li>
+                </ul>
+            </nav>
+
+            <!-- Utility Icons -->
+            <div class="header-icons">
+                <a href="#" class="icon-link"><i class="fas fa-search"></i></a>
+                <a href="#" class="icon-link" id="userIcon"><i class="far fa-user"></i></a>
+                <a href="#" class="icon-link icon-badge-wrapper">
+                    <i class="far fa-heart"></i>
+                    <span class="icon-badge count-badge-red">0</span>
+                </a>
+                <a href="#" class="icon-link icon-cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">(0)</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Slider Section -->
+    <section class="hero-slider">
+        <div class="slider-container">
+            <!-- Slide 1 -->
+            <div class="slide active" style="background-image: url('assets/h1-s1.png');">
+                <div class="slide-overlay"></div>
+                <div class="slide-content text-right">
+                    <div class="slide-text-wrapper">
+                        <h4 class="slide-subheading">STEP INTO STYLE</h4>
+                        <h1 class="slide-heading">Discover The Latest<br>Trends In Footwear</h1>
+                        <p class="slide-text">From classic sneakers to trendy boots, our<br>collection has something for
+                            everyone.</p>
+                        <a href="#" class="btn-primary">SHOP NOW &rarr;</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="slide" style="background-image: url('assets/h1-s2.png');">
+                <div class="slide-overlay"></div>
+                <div class="slide-content text-right">
+                    <div class="slide-text-wrapper">
+                        <h4 class="slide-subheading">ELEVATE YOUR LOOK</h4>
+                        <h1 class="slide-heading">Find The Perfect Pair<br>Of Shoes To Complete.</h1>
+                        <p class="slide-text">Explore our wide range of styles, colors, and<br>materials to find the
+                            perfect shoes for any occasion.</p>
+                        <a href="#" class="btn-primary">SHOP NOW &rarr;</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="slide" style="background-image: url('assets/h1-s3.png');">
+                <div class="slide-overlay"></div>
+                <div class="slide-content text-left">
+                    <div class="slide-text-wrapper">
+                        <h4 class="slide-subheading">COMFORT MEETS FASHION</h4>
+                        <h1 class="slide-heading">Discover Shoes That Look<br>Great And Feel Even Better.</h1>
+                        <p class="slide-text">Our collection features comfortable and stylish footwear<br>designed to
+                            keep your feet happy all day long.</p>
+                        <a href="#" class="btn-primary">SHOP NOW &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slider Controls -->
+        <div class="slider-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section class="collections-section reveal">
+        <div class="collection-card" style="background-image: url('assets/men_collection_bg.png');">
+            <div class="collection-content">
+                <h4 class="collection-subtitle">TRENDING</h4>
+                <h3 class="collection-title">Men<br>Collections</h3>
+                <a href="#" class="collection-link">SHOP NOW</a>
+            </div>
+        </div>
+        <div class="collection-card" style="background-image: url('assets/women_collection_bg.png');">
+            <div class="collection-content">
+                <h4 class="collection-subtitle">LATEST</h4>
+                <h3 class="collection-title">Women<br>Collections</h3>
+                <a href="#" class="collection-link">SHOP NOW</a>
+            </div>
+        </div>
+        <div class="collection-card" style="background-image: url('assets/kid_collection_bg.png');">
+            <div class="collection-content">
+                <h4 class="collection-subtitle">COMFORT</h4>
+                <h3 class="collection-title">Kid<br>Collections</h3>
+                <a href="#" class="collection-link">SHOP NOW</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Header Section -->
+    <section class="products-header">
+        <h5 class="section-subtitle">THE LATEST TRENDS IN ATHLETIC FOOTWEAR</h5>
+        <h2 class="section-title">Sneakers & Kicks</h2>
+        <div class="product-tabs">
+            <a href="#" class="tab active">FEATURED</a>
+            <a href="#" class="tab">NEW ARRIVALS</a>
+            <a href="#" class="tab">BEST SELLER</a>
+        </div>
+    </section>
+
+    <!-- Products Grid Section -->
+    <section class="products-container reveal">
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-item">
+                <div class="product-image-box">
+                    <img src="assets/prod1.png" alt="Classic White Tennis Sneakers" class="img-primary">
+                    <img src="assets/prod3.png" alt="Classic White Tennis Sneakers" class="img-secondary">
+                    <div class="product-actions">
+                        <button class="action-btn add-to-cart" title="Add to Cart">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span>ADD TO CART</span>
+                        </button>
+                        <div class="action-group">
+                            <button class="action-btn quick-view" title="Quick View"><i class="far fa-eye"></i></button>
+                            <button class="action-btn add-to-wishlist" title="Add to Wishlist"><i
+                                    class="far fa-heart"></i></button>
+                            <button class="action-btn add-to-compare" title="Add to Compare"><i
+                                    class="fas fa-arrows-rotate"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <p class="product-price">$25.00</p>
+                    <h3 class="product-name">Classic White Tennis Sneakers</h3>
+                    <p class="product-brand">SportyFeet</p>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-item">
+                <div class="product-image-box">
+                    <img src="assets/prod2.png" alt="Waterproof Hiking Boots" class="img-primary">
+                    <img src="assets/prod4.png" alt="Waterproof Hiking Boots" class="img-secondary">
+                    <div class="product-timer">
+                        <div class="time-block"><span>1624</span><small>Days</small></div>
+                        <div class="time-block"><span>00</span><small>Hours</small></div>
+                        <div class="time-block"><span>03</span><small>Mins</small></div>
+                        <div class="time-block"><span>42</span><small>Secs</small></div>
+                    </div>
+                    <div class="product-actions">
+                        <button class="action-btn add-to-cart" title="Add to Cart">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span>ADD TO CART</span>
+                        </button>
+                        <div class="action-group">
+                            <button class="action-btn quick-view" title="Quick View"><i class="far fa-eye"></i></button>
+                            <button class="action-btn add-to-wishlist" title="Add to Wishlist"><i
+                                    class="far fa-heart"></i></button>
+                            <button class="action-btn add-to-compare" title="Add to Compare"><i
+                                    class="fas fa-arrows-rotate"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-colors">
+                        <span class="color-dot active" style="background-color: #000;"></span>
+                        <span class="color-dot" style="background-color: #555;"></span>
+                        <span class="color-dot" style="background-color: #111;"></span>
+                    </div>
+                    <p class="product-price">$25.00</p>
+                    <h3 class="product-name">Waterproof Hiking Boots</h3>
+                    <p class="product-brand">TrailGear</p>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-item">
+                <div class="product-image-box">
+                    <img src="assets/prod3.png" alt="Classic Leather Sneakers" class="img-primary">
+                    <img src="assets/prod1.png" alt="Classic Leather Sneakers" class="img-secondary">
+                    <div class="product-actions">
+                        <button class="action-btn add-to-cart" title="Add to Cart">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span>ADD TO CART</span>
+                        </button>
+                        <div class="action-group">
+                            <button class="action-btn quick-view" title="Quick View"><i class="far fa-eye"></i></button>
+                            <button class="action-btn add-to-wishlist" title="Add to Wishlist"><i
+                                    class="far fa-heart"></i></button>
+                            <button class="action-btn add-to-compare" title="Add to Compare"><i
+                                    class="fas fa-arrows-rotate"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <p class="product-price">$21.00</p>
+                    <h3 class="product-name">Classic Leather Sneakers</h3>
+                    <p class="product-brand">UrbanStep</p>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-item">
+                <div class="product-image-box">
+                    <img src="assets/prod4.png" alt="High-Top Canvas Sneakers" class="img-primary">
+                    <img src="assets/prod2.png" alt="High-Top Canvas Sneakers" class="img-secondary">
+                    <div class="product-actions">
+                        <button class="action-btn add-to-cart" title="Add to Cart">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span>ADD TO CART</span>
+                        </button>
+                        <div class="action-group">
+                            <button class="action-btn quick-view" title="Quick View"><i class="far fa-eye"></i></button>
+                            <button class="action-btn add-to-wishlist" title="Add to Wishlist"><i
+                                    class="far fa-heart"></i></button>
+                            <button class="action-btn add-to-compare" title="Add to Compare"><i
+                                    class="fas fa-arrows-rotate"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <p class="product-price">$25.00</p>
+                    <h3 class="product-name">High-Top Canvas Sneakers</h3>
+                    <p class="product-brand">TrendyFeet</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotional Banner Section -->
+    <section class="promo-banner-section reveal">
+        <div class="promo-banner" style="background-image: url('assets/h1-s3.png');">
+            <div class="promo-overlay"></div>
+            <div class="promo-content">
+                <div class="promo-text-wrapper">
+                    <h4 class="promo-subheading">COMFORT MEETS FASHION</h4>
+                    <h1 class="promo-heading">Discover shoes that look great<br>and feel even better</h1>
+                    <p class="promo-text">Our collection features comfortable and stylish footwear designed to keep your
+                        feet happy all day long.</p>
+                    <a href="#" class="btn-primary">SHOP NOW &rarr;</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Marquee -->
+        <div class="promo-marquee">
+            <div class="promo-marquee-content">
+                <span>code NEWSHOES15</span>
+                <span class="dot"></span>
+                <span>Buy one pair of shoes, get the second pair 50% off. Use code BOGO50</span>
+                <span class="dot"></span>
+                <span>Enjoy 20% off your entire order with the code SHOEFRESH20</span>
+                <span class="dot"></span>
+                <span>code NEWSHOES15</span>
+                <span class="dot"></span>
+                <span>Buy one pair of shoes, get the second pair 50% off. Use code BOGO50</span>
+                <span class="dot"></span>
+                <span>Enjoy 20% off your entire order with the code SHOEFRESH20</span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Boots & Booties Category Section -->
+    <section class="category-section reveal">
+        <div class="category-header">
+            <h5 class="section-subtitle">STYLISH AND COMFORTABLE FOR EVERY SEASON</h5>
+            <h2 class="section-title">Boots & Booties</h2>
+            <p class="category-desc">Check out our collection of the top New Products<br>that encourage conversion.</p>
+        </div>
+        <div class="category-grid">
+            <!-- Category 1 -->
+            <a href="#" class="category-card">
+                <div class="category-image">
+                    <img src="assets/cat_athletic.png" alt="Athletic Footwear">
+                </div>
+                <span class="category-label">Athletic Footwear <em>8</em></span>
+            </a>
+            <!-- Category 2 -->
+            <a href="#" class="category-card">
+                <div class="category-image">
+                    <img src="assets/cat_luxury.png" alt="Luxury Leather Shoes">
+                </div>
+                <span class="category-label active">Luxury Leather Shoes <em>8</em></span>
+            </a>
+            <!-- Category 3 -->
+            <a href="#" class="category-card">
+                <div class="category-image">
+                    <img src="assets/cat_sustainable.png" alt="Sustainable Footwear">
+                </div>
+                <span class="category-label">Sustainable Footwear <em>8</em></span>
+            </a>
+            <!-- Category 4 -->
+            <a href="#" class="category-card">
+                <div class="category-image">
+                    <img src="assets/cat_sandals.png" alt="Sandals & Slides">
+                </div>
+                <span class="category-label">Sandals & Slides <em>8</em></span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Side Features -->
+    <div class="compare-badge">
+        <span>Compare</span>
+        <span class="compare-count">0</span>
+    </div>
+
+    <a href="#" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+    <!-- Featured Banner Grid Section -->
+    <section class="featured-banner-grid reveal">
+        <div class="featured-grid-header">
+            <h5 class="featured-mini-title">FASHION SNEAKERS</h5>
+            <h2 class="featured-main-title">Timeless styles for everyday wear</h2>
+            <p class="featured-desc">High-performance footwear for sports and<br>workouts</p>
+        </div>
+        <div class="featured-cards-container">
+            <!-- Card 1 -->
+            <div class="featured-card" style="background-image: url('assets/feature_comfort.png');">
+                <div class="f-card-content">
+                    <span class="f-card-tag">COMFORT MEETS FASHION</span>
+                    <h3 class="f-card-title">Discover shoes<br>that look great</h3>
+                    <a href="#" class="f-card-link">SHOP NOW</a>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="featured-card" style="background-image: url('assets/feature_style.png');">
+                <div class="f-card-content">
+                    <span class="f-card-tag">ELEVATE YOUR LOOK</span>
+                    <h3 class="f-card-title">Find the perfect pair of<br>shoes</h3>
+                    <a href="#" class="f-card-link">SHOP NOW</a>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="featured-card" style="background-image: url('assets/feature_trends.png');">
+                <div class="f-card-content">
+                    <span class="f-card-tag">STEP INTO STYLE</span>
+                    <h3 class="f-card-title">The latest trends in<br>footwear</h3>
+                    <a href="#" class="f-card-link">SHOP NOW</a>
+                </div>
+            </div>
+            <!-- Card 4 -->
+            <div class="featured-card featured-card-wide" style="background-image: url('assets/feature_brands.png');">
+                <div class="f-card-content">
+                    <span class="f-card-tag">SHOP BY BRAND</span>
+                    <h3 class="f-card-title">Find your favorite<br>brands and styles</h3>
+                    <a href="#" class="f-card-link">SHOP NOW</a>
+                </div>
+            </div>
+            <!-- Card 5 -->
+            <div class="featured-card featured-card-wide" style="background-image: url('assets/feature_sale.png');">
+                <div class="f-card-content">
+                    <span class="f-card-tag">SALE AND CLEARANCE</span>
+                    <h3 class="f-card-title">Shop our latest deals<br>and discounts</h3>
+                    <a href="#" class="f-card-link">SHOP NOW</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Styles Section -->
+    <section class="popular-styles-section reveal">
+        <div class="popular-styles-container">
+            <div class="popular-styles-text">
+                <span class="ps-tag">OUR MOST POPULAR STYLES</span>
+                <h2 class="ps-title">Save big on shoes<br>from last season</h2>
+                <div class="ps-description">
+                    <p>Morbi natoque id finibus natoque sapien turpis elementum maximus. Sociosqu auctor a urna
+                        consequat laoreet nisi accumsan magna. Adipiscing vulputate nec euismod, a aliquam enim. Mi
+                        facilisi ex est habitant lacus sagittis vitae.</p>
+                    <p>Molestie dolor mus vitae penatibus sed lectus convallis ut neque. Leo elementum euismod penatibus
+                        cras sociosqu aliquet tellus.</p>
+                </div>
+                <a href="#" class="btn-ps">SHOP NOW &rarr;</a>
+            </div>
+            <div class="popular-styles-images">
+                <div class="ps-img-left">
+                    <img src="assets/popular_blue.png" alt="Popular Blue Sneakers">
+                </div>
+                <div class="ps-img-right">
+                    <img src="assets/popular_red.png" alt="Popular Red Sneakers">
+                    <div class="ps-video-play">
+                        <div class="rotating-text" id="rotatingText">
+                            FASHION STORE - NEW COLLECTION - 
+                        </div>
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Huge Discounts Section -->
+    <section class="discounts-section reveal">
+        <div class="section-container">
+            <div class="discounts-header">
+                <h2 class="discounts-title">Huge discounts on last season's styles</h2>
+                <p class="discounts-subtitle">Himenaeos nascetur tristique consequat mus ad.<br>Accumsan fringilla in
+                    laoreet id bibendum et.</p>
+            </div>
+            <div class="discounts-grid">
+                <!-- Row 1 -->
+                <div class="discount-item">
+                    <div class="discount-img-box">
+                        <img src="assets/prod1.png" alt="Classic White Tennis Sneakers">
+                        <div class="product-actions">
+                            <button class="action-btn add-to-wishlist" title="Add to Wishlist"><i
+                                    class="far fa-heart"></i></button>
+                            <button class="action-btn add-to-cart" title="Add to Cart"><i
+                                    class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="discount-info">
+                        <h4 class="discount-name">Classic White Tennis Sneakers</h4>
+                        <p class="discount-price">$25.00</p>
+                    </div>
+                </div>
+                <div class="discount-item">
+                    <div class="discount-img-box">
+                        <img src="assets/prod1.png" alt="Classic White Tennis Sneakers">
+                        <div class="product-actions">
+                            <button class="action-btn add-to-wishlist" title="Add to Wishlist"><i
+                                    class="far fa-heart"></i></button>
+                            <button class="action-btn add-to-cart" title="Add to Cart"><i
+                                    class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="discount-info">
+                        <h4 class="discount-name">Classic White Tennis Sneakers</h4>
+                        <p class="discount-price">$25.00</p>
+                    </div>
+                </div>
+                <div class="discount-item">
+                    <div class="discount-img-box">
+                        <img src="assets/prod1.png" alt="Classic White Tennis Sneakers">
+                        <div class="product-actions">
+                            <button class="action-btn add-to-wishlist" title="Add to Wishlist"><i
+                                    class="far fa-heart"></i></button>
+                            <button class="action-btn add-to-cart" title="Add to Cart"><i
+                                    class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="discount-info">
+                        <h4 class="discount-name">Classic White Tennis Sneakers</h4>
+                        <p class="discount-price">$25.00</p>
+                    </div>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="discount-item">
+                    <div class="discount-img-box">
+                        <img src="assets/prod2.png" alt="Waterproof Hiking Boots">
+                        <div class="product-actions">
+                            <button class="action-btn add-to-wishlist" title="Add to Wishlist"><i
+                                    class="far fa-heart"></i></button>
+                            <button class="action-btn add-to-cart" title="Add to Cart"><i
+                                    class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="discount-info">
+                        <h4 class="discount-name">Waterproof Hiking Boots</h4>
+                        <p class="discount-price">$25.00</p>
+                    </div>
+                </div>
+                <div class="discount-item">
+                    <div class="discount-img-box">
+                        <img src="assets/prod2.png" alt="Waterproof Hiking Boots">
+                        <div class="product-actions">
+                            <button class="action-btn add-to-wishlist" title="Add to Wishlist"><i
+                                    class="far fa-heart"></i></button>
+                            <button class="action-btn add-to-cart" title="Add to Cart"><i
+                                    class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="discount-info">
+                        <h4 class="discount-name">Waterproof Hiking Boots</h4>
+                        <p class="discount-price">$25.00</p>
+                    </div>
+                </div>
+                <div class="discount-item">
+                    <div class="discount-img-box">
+                        <img src="assets/prod2.png" alt="Waterproof Hiking Boots">
+                        <div class="product-actions">
+                            <button class="action-btn add-to-wishlist" title="Add to Wishlist"><i
+                                    class="far fa-heart"></i></button>
+                            <button class="action-btn add-to-cart" title="Add to Cart"><i
+                                    class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="discount-info">
+                        <h4 class="discount-name">Waterproof Hiking Boots</h4>
+                        <p class="discount-price">$25.00</p>
+                    </div>
+                </div>
+
+                <!-- Row 3 -->
+                <div class="discount-item">
+                    <div class="discount-img-box">
+                        <img src="assets/prod3.png" alt="Classic Leather Sneakers">
+                    </div>
+                    <div class="discount-info">
+                        <h4 class="discount-name">Classic Leather Sneakers</h4>
+                        <p class="discount-price">$21.00</p>
+                    </div>
+                </div>
+                <div class="discount-item">
+                    <div class="discount-img-box">
+                        <img src="assets/prod3.png" alt="Classic Leather Sneakers">
+                    </div>
+                    <div class="discount-info">
+                        <h4 class="discount-name">Classic Leather Sneakers</h4>
+                        <p class="discount-price">$21.00</p>
+                    </div>
+                </div>
+                <div class="discount-item">
+                    <div class="discount-img-box">
+                        <img src="assets/prod3.png" alt="Classic Leather Sneakers">
+                    </div>
+                    <div class="discount-info">
+                        <h4 class="discount-name">Classic Leather Sneakers</h4>
+                        <p class="discount-price">$21.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Store Haven Banner Section -->
+    <section class="store-haven-section">
+        <div class="store-haven-container">
+            <div class="store-haven-content">
+                <h2 class="store-haven-title">Discover Our Stores: Your Local Shoe Haven</h2>
+                <a href="#" class="btn-store">FIND STORE</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Highlights Section -->
+    <section class="brand-highlights-section reveal">
+        <div class="section-container">
+            <div class="brand-highlights-header">
+                <h2 class="brand-highlights-title">Customer Feedback Highlights</h2>
+                <p class="brand-highlights-subtitle">Laoreet ridiculus congue magna malesuada<br>phasellus condimentum
+                    taciti mus primis.</p>
+            </div>
+            <div class="brand-logos-grid">
+                <div class="brand-logo-item"><span>renomé</span></div>
+                <div class="brand-logo-item"><span>POWER</span></div>
+                <div class="brand-logo-item"><span>CONNECT</span></div>
+                <div class="brand-logo-item"><span>vagoda</span></div>
+                <div class="brand-logo-item"><span>intrum</span></div>
+                <div class="brand-logo-item"><span>Renové</span></div>
+                <div class="brand-logo-item"><span>ELEVATE</span></div>
+                <div class="brand-logo-item"><span>ZAVANA</span></div>
+                <div class="brand-logo-item"><span>RIVAL</span></div>
+                <div class="brand-logo-item"><span>voli.me</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recently Our Posts (Blog) Section -->
+    <section class="blog-section reveal">
+        <div class="section-container">
+            <div class="blog-header">
+                <h2 class="blog-main-title">Recently Our Posts</h2>
+                <p class="blog-subtitle">Sit amet conse ctetur adipisicing elit, sed do eiusmod tempor incididunt ut
+                    labore et dolore magna aliqua.</p>
+            </div>
+
+            <div class="blog-content-grid">
+                <!-- Main Featured Post -->
+                <div class="blog-card-featured">
+                    <div class="blog-img-wrapper">
+                        <img src="assets/blog1.png" alt="The Future Of Footwear">
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-meta">
+                            <span>Oct 28 2024</span>
+                            <span class="meta-divider"></span>
+                            <span><i class="far fa-comment"></i> 0 comments</span>
+                        </div>
+                        <h3 class="blog-card-title">The Future Of Footwear: A Look Ahead</h3>
+                    </div>
+                </div>
+
+                <!-- Side Posts -->
+                <div class="blog-side-posts">
+                    <!-- Side Post 1 -->
+                    <div class="blog-card-side">
+                        <div class="side-img-wrapper">
+                            <img src="assets/blog2.png" alt="Eco-Friendly Footwear">
+                        </div>
+                        <div class="side-content-wrapper">
+                            <div class="blog-meta">
+                                <span>Oct 28 2024</span>
+                                <span class="meta-divider"></span>
+                                <span><i class="far fa-comment"></i> 0 comments</span>
+                            </div>
+                            <h3 class="side-post-title">Eco-Friendly Footwear: Sustainable Style</h3>
+                        </div>
+                    </div>
+
+                    <!-- Side Post 2 -->
+                    <div class="blog-card-side">
+                        <div class="side-img-wrapper">
+                            <img src="assets/blog3.png" alt="Sneaker Care Guide">
+                        </div>
+                        <div class="side-content-wrapper">
+                            <div class="blog-meta">
+                                <span>Oct 17 2024</span>
+                                <span class="meta-divider"></span>
+                                <span><i class="far fa-comment"></i> 0 comments</span>
+                            </div>
+                            <h3 class="side-post-title">The Ultimate Guide to Sneaker Care</h3>
+                        </div>
+                    </div>
+
+                    <!-- Side Post 3 -->
+                    <div class="blog-card-side">
+                        <div class="side-img-wrapper">
+                            <img src="assets/blog4.png" alt="Styling Sneakers">
+                        </div>
+                        <div class="side-content-wrapper">
+                            <div class="blog-meta">
+                                <span>Oct 17 2024</span>
+                                <span class="meta-divider"></span>
+                                <span><i class="far fa-comment"></i> 0 comments</span>
+                            </div>
+                            <h3 class="side-post-title">How to Style Your Favorite Sneakers</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subscribe Newsletter Banner -->
+    <section class="subscribe-banner">
+        <div class="subscribe-container">
+            <div class="subscribe-left">
+                <h2 class="subscribe-title">SUBSCRIBE TO OUR NEWS<br>ARTICLES</h2>
+                <form class="subscribe-form">
+                    <input type="email" placeholder="Your email" required>
+                    <button type="submit">SUBSCRIBE</button>
+                </form>
+            </div>
+            <div class="subscribe-right">
+                <img src="assets/subscribe_banner.png" alt="Featured Sneaker">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="main-footer">
+        <div class="footer-top">
+            <div class="footer-container">
+                <div class="footer-column">
+                    <h3 class="footer-title">INFOMATION</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Returns Policy</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">QUICK LINKS</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">My Account</a></li>
+                        <li><a href="#">My Cart</a></li>
+                        <li><a href="#">Size Chart</a></li>
+                        <li><a href="#">Wishlist</a></li>
+                        <li><a href="#">Gift Card</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-text">SHO<i class="fas fa-shoe-prints"></i>Z</span>
+                    </div>
+                    <div class="footer-contact">
+                        <p>T: + (08) 9055 0269</p>
+                        <p>E: <a href="mailto:example@example.com">example@example.com</a></p>
+                        <p>50 Porana Place, West Casuarinas,<br>Western Australia, Australia.</p>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">CATEGORIES</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Athletic Footwear</a></li>
+                        <li><a href="#">Boots for Every Occasion</a></li>
+                        <li><a href="#">Luxury Leather Shoes</a></li>
+                        <li><a href="#">Sandals & Slides</a></li>
+                        <li><a href="#">Sneakerhead's Haven</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">SUPPORT</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Newsletter</a></li>
+                        <li><a href="#">Gift Cards</a></li>
+                        <li><a href="#">Sign In</a></li>
+                        <li><a href="#">My Account</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-container">
+                <div class="footer-copy">
+                    Copyright © 2024 <span class="accent-text">Shooz.</span> All rights reserved
+                </div>
+                <div class="footer-payments">
+                    <i class="fab fa-cc-amex" title="Amex"></i>
+                    <i class="fab fa-apple-pay" title="Apple Pay"></i>
+                    <i class="fab fa-cc-diners-club" title="Diners Club"></i>
+                    <i class="fab fa-cc-discover" title="Discover"></i>
+                    <i class="fab fa-cc-jcb" title="JCB"></i>
+                    <i class="fab fa-cc-mastercard" title="Mastercard"></i>
+                    <i class="fab fa-cc-visa" title="Visa"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Newsletter Popup -->
+    <div class="popup-overlay" id="newsletterPopup">
+        <div class="popup-content">
+            <button class="popup-close" id="closePopup">&times;</button>
+            <div class="popup-left">
+                <h2>Stay Styled, Stay<br>Informed!</h2>
+                <p>Unlock Fashion Secrets and Exclusive Offers! Join our fashion community and be the first to know
+                    about the latest trends, exclusive collections, and insider deals.</p>
+                <form class="popup-form">
+                    <input type="email" placeholder="Your email" required>
+                    <button type="submit" class="btn-subscribe">SUBSCRIBE</button>
+                </form>
+            </div>
+            <div class="popup-right"
+                style="background-image: url('https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div class="popup-overlay" id="loginPopup">
+        <div class="popup-content login-popup">
+            <button class="popup-close" id="closeLogin">&times;</button>
+            <div class="login-container">
+                <h2 class="login-title">Login</h2>
+                <p class="login-subtitle">Please enter your e-mail and password:</p>
+                <form class="login-form" id="loginForm">
+                    <input type="email" placeholder="Email" required>
+                    <input type="password" placeholder="Password" required>
+                    <a href="#" class="forgot-password">Forgot your password?</a>
+                    <button type="submit" class="btn-login">LOGIN</button>
+                </form>
+                <p class="new-customer">New customer? <a href="#">Register</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Drawer -->
+    <div class="cart-drawer-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-drawer-header">
+            <h3>SHOPPING CART</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items-container" id="cartItemsList">
+            <div class="empty-cart-msg">Your cart is currently empty.</div>
+        </div>
+        <div class="cart-drawer-footer">
+            <div class="cart-total-row">
+                <span>SUBTOTAL:</span>
+                <span id="cartSubtotal">$0.00</span>
+            </div>
+            <p class="cart-shipping-note">Shipping & taxes calculated at checkout</p>
+            <div class="cart-drawer-btns">
+                <a href="#" class="btn-view-cart">VIEW CART</a>
+                <a href="#" class="btn-checkout">CHECKOUT</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Purchase Notification Pop-up -->
+    <div class="purchase-notification" id="purchaseNotification">
+        <button class="purchase-close" id="closePurchase">&times;</button>
+        <div class="purchase-img">
+            <img src="assets/prod1.png" id="purchaseImg" alt="Product">
+        </div>
+        <div class="purchase-info">
+            <p class="purchase-text">Someone recently bought <strong id="purchaseName">Classic White Tennis Sneakers</strong></p>
+            <p class="purchase-location">in <span id="purchaseLoc">Beijing, China</span></p>
+            <p class="purchase-time" id="purchaseTime">about 16 minutes ago</p>
+        </div>
+        <div class="purchase-progress"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+
+</html>
